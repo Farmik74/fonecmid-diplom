@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b3c14d20-7e4a-4c11-9a22-1102a0000001">
+  <producedTypes>
+    <objectType typeId="b3c14d20-7e4a-4c11-9a22-1102a0000002" valueTypeId="b3c14d20-7e4a-4c11-9a22-1102a0000003"/>
+    <refType typeId="b3c14d20-7e4a-4c11-9a22-1102a0000004" valueTypeId="b3c14d20-7e4a-4c11-9a22-1102a0000005"/>
+    <selectionType typeId="b3c14d20-7e4a-4c11-9a22-1102a0000006" valueTypeId="b3c14d20-7e4a-4c11-9a22-1102a0000007"/>
+    <listType typeId="b3c14d20-7e4a-4c11-9a22-1102a0000008" valueTypeId="b3c14d20-7e4a-4c11-9a22-1102a0000009"/>
+    <managerType typeId="b3c14d20-7e4a-4c11-9a22-1102a0000010" valueTypeId="b3c14d20-7e4a-4c11-9a22-1102a0000011"/>
+  </producedTypes>
+  <name>ВКМ_Сотрудники</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сотрудники</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ВКМ_Сотрудники.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ВКМ_Сотрудники.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Сотрудник</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="b3c14d20-7e4a-4c11-9a22-1102a0000012">
+    <name>Пользователь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пользователь</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b3c14d20-7e4a-4c11-9a22-1103c0000001">
+  <producedTypes>
+    <managerType typeId="b3c14d20-7e4a-4c11-9a22-1103c0000002" valueTypeId="b3c14d20-7e4a-4c11-9a22-1103c0000003"/>
+    <valueManagerType typeId="b3c14d20-7e4a-4c11-9a22-1103c0000004" valueTypeId="b3c14d20-7e4a-4c11-9a22-1103c0000005"/>
+    <valueKeyType typeId="b3c14d20-7e4a-4c11-9a22-1103c0000006" valueTypeId="b3c14d20-7e4a-4c11-9a22-1103c0000007"/>
+  </producedTypes>
+  <name>ВКМ_НоменклатураАбонентскаяПлата</name>
+  <synonym>
+    <key>ru</key>
+    <value>Номенклатура абонентской платы</value>
+  </synonym>
+  <type>
+    <types>CatalogRef.Номенклатура</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <toolTip>
+    <key>ru</key>
+    <value>Элемент справочника Номенклатура для строки абонентской платы в актах</value>
+  </toolTip>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>
