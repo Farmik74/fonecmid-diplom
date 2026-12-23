@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="82e2b2fb-9ddf-4eb9-b1e2-9e01685778c3">
+  <name>ВКМ_ДобавлениеИзменениеОбслуживаниеКлиента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Добавление и изменение документов Обслуживание клиента (ВКМ)</value>
+  </synonym>
+</mdclass:Role>

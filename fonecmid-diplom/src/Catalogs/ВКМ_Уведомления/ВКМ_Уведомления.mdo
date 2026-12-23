@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="12518a0e-770d-4fe1-83ab-eab82d97d161">
+  <producedTypes>
+    <objectType typeId="df5e57d6-79c1-4379-bfe6-05a451718515" valueTypeId="cb7f6f0d-c157-4524-9c18-607b89f08c24"/>
+    <refType typeId="0c77b8bc-7f06-42f4-a67e-5eeee9b35a29" valueTypeId="d4317ad7-7605-47b3-9d77-6eab34984d65"/>
+    <selectionType typeId="b9acc86e-5eb0-440f-9d1b-cd8f5aa508b0" valueTypeId="157f43df-669a-4106-a974-1fcf95f43356"/>
+    <listType typeId="5d580818-4c9c-4afe-badb-973c145e02bc" valueTypeId="a8373a3f-80bf-4d14-b268-12514b622fa1"/>
+    <managerType typeId="696b185e-7ad7-4ebe-a177-8b9f9bcc9c7d" valueTypeId="c2f1a390-c369-4262-b266-a5e25113c10e"/>
+  </producedTypes>
+  <name>ВКМ_Уведомления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Уведомления телеграм-боту для отправки</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Уведомление телеграм-боту</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="411f9a47-6417-4677-b48f-92df88db2d04">
+    <name>ТекстСообщения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст сообщения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>
