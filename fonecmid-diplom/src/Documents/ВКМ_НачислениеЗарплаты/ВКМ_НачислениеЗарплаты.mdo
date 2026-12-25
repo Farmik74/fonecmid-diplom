@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6113af46-3db6-5de8-b5c4-d5a29c1fc988">
+  <producedTypes>
+    <objectType typeId="432c334a-f7bb-518a-9730-563a16724bae" valueTypeId="220b426f-f2d0-5b86-ba66-acb3fd420f75"/>
+    <refType typeId="7c72fd56-99ac-5c48-bd92-d2b74b8204ec" valueTypeId="dcffdff3-16df-530d-a449-75c700e19cf3"/>
+    <selectionType typeId="e44e33d3-2b9c-55f6-b4f6-913497779987" valueTypeId="11c50abd-57e9-59cd-819d-45c3d9afe737"/>
+    <listType typeId="94f0f32a-5c9c-5782-ace8-0bf353c1ce00" valueTypeId="c46d3624-52a8-5cc1-8ce6-0d63b953205f"/>
+    <managerType typeId="95960f21-3e3a-54f1-89cd-75ff104a63ce" valueTypeId="e9c67562-54ee-500d-a7d1-e447896b1b18"/>
+  </producedTypes>
+  <name>ВКМ_НачислениеЗарплаты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Начисление зарплаты</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ВКМ_НачислениеЗарплаты.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <listPresentation>
+    <key>ru</key>
+    <value>Начисления зарплаты</value>
+  </listPresentation>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ВКМ_НачислениеЗарплаты.Form.ФормаДокумента</defaultObjectForm>
+  <registerRecords>CalculationRegister.ВКМ_ОсновныеНачисления</registerRecords>
+  <registerRecords>CalculationRegister.ВКМ_ДополнительныеНачисления</registerRecords>
+  <registerRecords>CalculationRegister.ВКМ_Удержания</registerRecords>
+  <registerRecords>AccumulationRegister.ВКМ_ВзаиморасчетыССотрудниками</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="86794d9d-2ade-5b91-b07d-396d4fb65eab">
+    <name>ПериодРегистрации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Период регистрации</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="4f7a8fa5-20e7-523a-8a21-5557d16ef0b0">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="11e7d6f1-46c5-5aae-99b7-6033bf06aa48">
+    <producedTypes>
+      <objectType typeId="661cf55c-8a91-58f0-a52b-38f4a70854b2" valueTypeId="6a66f4f5-c464-592d-b22b-f302b11cab22"/>
+      <rowType typeId="a6d4438f-129d-552a-8a2b-43576b870837" valueTypeId="f9c12644-ff9f-5a5b-8d31-16c69e2c8b14"/>
+    </producedTypes>
+    <name>ОсновныеНачисления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основные начисления</value>
+    </synonym>
+    <attributes uuid="717bc578-4266-579b-96e0-a9e06dadf0b8">
+      <name>Сотрудник</name>
+      <synonym><key>ru</key><value>Сотрудник</value></synonym>
+      <type><types>CatalogRef.ВКМ_Сотрудники</types></type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="209c7b93-2c5b-5d4b-8dda-9a733b0ab6f7">
+      <name>ВидРасчета</name>
+      <synonym><key>ru</key><value>Вид расчета</value></synonym>
+      <type><types>ChartOfCalculationTypesRef.ВКМ_ОсновныеНачисления</types></type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="78d903e0-35cd-53b5-8a62-7181ff0b4a9a">
+      <name>ДатаНачала</name>
+      <synonym><key>ru</key><value>Дата начала</value></synonym>
+      <type><types>Date</types><dateQualifiers><dateFractions>Date</dateFractions></dateQualifiers></type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="e05519da-7447-5171-981e-9e993cb4b072">
+      <name>ДатаОкончания</name>
+      <synonym><key>ru</key><value>Дата окончания</value></synonym>
+      <type><types>Date</types><dateQualifiers><dateFractions>Date</dateFractions></dateQualifiers></type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="9e0735cf-bcdb-596b-9e5a-6e21180878bb">
+      <name>ГрафикРаботы</name>
+      <synonym><key>ru</key><value>График работы</value></synonym>
+      <type><types>CatalogRef.ВКМ_ГрафикиРаботы</types></type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="1cb049a7-bbca-5639-9325-fa819bb29aa5">
+      <name>Размер</name>
+      <synonym><key>ru</key><value>Размер</value></synonym>
+      <type><types>Number</types><numberQualifiers><precision>15</precision><scale>2</scale><nonNegative>true</nonNegative></numberQualifiers></type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="52dc9d8f-8fdb-5899-9d49-a2d0be177d65">
+      <name>Результат</name>
+      <synonym><key>ru</key><value>Результат</value></synonym>
+      <type><types>Number</types><numberQualifiers><precision>15</precision><scale>2</scale></numberQualifiers></type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="30a2091c-bf51-5344-828e-d2975f220139">
+    <producedTypes>
+      <objectType typeId="cbebd043-5f93-5f2e-88e1-eff875b19557" valueTypeId="d5cfbfdf-b444-506f-9137-2aa4ef2fe8d7"/>
+      <rowType typeId="efbe9e44-8bac-5d29-aad6-c011603126dc" valueTypeId="05dd8e1e-0f3c-507d-b17c-46f1b71f30a4"/>
+    </producedTypes>
+    <name>ДополнительныеНачисления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дополнительные начисления</value>
+    </synonym>
+    <attributes uuid="d75762ab-5a3e-5e0c-8d67-1def00589446">
+      <name>Сотрудник</name>
+      <synonym><key>ru</key><value>Сотрудник</value></synonym>
+      <type><types>CatalogRef.ВКМ_Сотрудники</types></type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="1ee21d6b-1056-5a5e-8e1b-d471a09c50cf">
+      <name>ВидРасчета</name>
+      <synonym><key>ru</key><value>Вид расчета</value></synonym>
+      <type><types>ChartOfCalculationTypesRef.ВКМ_ДополнительныеНачисления</types></type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="0a42859a-9717-5665-8f5f-11e0ac96a627">
+      <name>Результат</name>
+      <synonym><key>ru</key><value>Результат</value></synonym>
+      <type><types>Number</types><numberQualifiers><precision>15</precision><scale>2</scale></numberQualifiers></type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="67da8a54-2b1a-50f4-87fb-62636ca90cc0">
+    <producedTypes>
+      <objectType typeId="c66b6266-9cd7-5b76-b7dc-bb6141316724" valueTypeId="363b0e8e-b0f1-5fb3-a01d-673e4cde9e51"/>
+      <rowType typeId="d3369e7b-8e9d-56c9-af5b-ebed6e41ac7a" valueTypeId="1ea0910f-4e2f-5f1d-afe0-17981a68601d"/>
+    </producedTypes>
+    <name>Удержания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Удержания</value>
+    </synonym>
+    <attributes uuid="b97c3f1f-c1a9-5fe2-862a-1e849f9f307d">
+      <name>Сотрудник</name>
+      <synonym><key>ru</key><value>Сотрудник</value></synonym>
+      <type><types>CatalogRef.ВКМ_Сотрудники</types></type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="76e31574-5f6e-5f85-b76d-ee4e44cefa54">
+      <name>ВидРасчета</name>
+      <synonym><key>ru</key><value>Вид расчета</value></synonym>
+      <type><types>ChartOfCalculationTypesRef.ВКМ_Удержания</types></type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="88454ae6-25e8-5402-baf3-67e4a3217bd7">
+      <name>Результат</name>
+      <synonym><key>ru</key><value>Результат</value></synonym>
+      <type><types>Number</types><numberQualifiers><precision>15</precision><scale>2</scale></numberQualifiers></type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCalculationTypes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9136b812-efcf-5567-9883-ce97e75d476c">
+  <producedTypes>
+    <objectType typeId="e87b88be-3ec9-5ab5-817d-2e9268fe38e7" valueTypeId="ba65dff0-70a8-59ad-9e21-bc967b2a77ec"/>
+    <refType typeId="6512410f-1d07-523a-9915-705b4ede46ce" valueTypeId="78adff7b-48be-5144-8b30-1d26e22c3a75"/>
+    <selectionType typeId="e4663599-32a7-59e3-9138-d667125d61fb" valueTypeId="0f0e4384-3cb5-559f-a418-d6bf1cf42bf6"/>
+    <listType typeId="d7c0dfa6-5150-572f-89d5-0e5f32c8c9f3" valueTypeId="6c3312c3-0d3d-5c18-a83a-928d50c3f34d"/>
+    <managerType typeId="83dfc243-b682-5b65-a36f-bcac65b60480" valueTypeId="d3f0a392-d429-5530-ad36-59920f1777a1"/>
+    <displacingCalculationTypesType typeId="23ef89c6-20c3-56ab-8d5d-a9305020d775" valueTypeId="2e34863a-2eea-5835-8708-b3f47b4f6f94"/>
+    <displacingCalculationTypesRowType typeId="939b37e8-3374-5fd5-abdc-53090139cddf" valueTypeId="f347b019-1c5d-5f79-ab03-c0e82b2a6d09"/>
+    <baseCalculationTypesType typeId="2f27dc45-e00a-5a1d-92cf-b5aa853f70ef" valueTypeId="6dab4fec-e105-5b41-a0d6-b171c2d2fdbb"/>
+    <baseCalculationTypesRowType typeId="f8a9b86e-819a-5754-9213-f8bd70d1be22" valueTypeId="2c84bf5d-3cdd-58cd-ac90-b4c65a8d4e17"/>
+    <leadingCalculationTypesType typeId="acaf1fdb-fe9b-57cb-a50e-7c4ba483aa7d" valueTypeId="01989761-7348-527c-b43c-b4008d05e79c"/>
+    <leadingCalculationTypesRowType typeId="0b2850c4-a4b6-557f-ace6-f20184ad6ab2" valueTypeId="74434738-53d3-5f44-8ee5-b02bc423141c"/>
+  </producedTypes>
+  <name>ВКМ_Удержания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Удержания</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <dependenceOnCalculationTypes>OnRegistrationPeriod</dependenceOnCalculationTypes>
+  <baseCalculationTypes>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления</baseCalculationTypes>
+  <baseCalculationTypes>ChartOfCalculationTypes.ВКМ_ДополнительныеНачисления</baseCalculationTypes>
+  <predefined>
+    <items id="2c3a658a-840b-5858-8234-32cb11bf42cc">
+      <name>НДФЛ</name>
+      <description>НДФЛ</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+      <base>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.Оклад</base>
+      <base>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.Отпуск</base>
+      <base>ChartOfCalculationTypes.ВКМ_ДополнительныеНачисления.ПроцентОтРабот</base>
+      <base>ChartOfCalculationTypes.ВКМ_ДополнительныеНачисления.ФиксированнаяПремия</base>
+      <leading>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.Оклад</leading>
+      <leading>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.Отпуск</leading>
+      <leading>ChartOfCalculationTypes.ВКМ_ДополнительныеНачисления.ПроцентОтРабот</leading>
+      <leading>ChartOfCalculationTypes.ВКМ_ДополнительныеНачисления.ФиксированнаяПремия</leading>
+    </items>
+  </predefined>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+</mdclass:ChartOfCalculationTypes>

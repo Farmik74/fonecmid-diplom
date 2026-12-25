@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CalculationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7c3fd1eb-e1a4-5c21-b37d-84c669d67d69">
+  <producedTypes>
+    <selectionType typeId="f669f069-212c-5a26-bdce-321abd0fdaca" valueTypeId="2e0f8489-6411-533a-801a-8e9cd097d774"/>
+    <listType typeId="6726e3b0-cb36-5341-b83d-e89a9d96a06b" valueTypeId="7a9ea33a-3c29-5d9a-b927-c18adc1b4577"/>
+    <managerType typeId="2b72cde1-9311-533b-97e3-1a94b263fd56" valueTypeId="1447b9a3-cba9-504e-b7c6-5713da1ca808"/>
+    <recordSetType typeId="11f7bf89-c5a7-51ef-8d23-95fa88f5259e" valueTypeId="7e9c93b7-02b2-5268-8937-7b2162c2a124"/>
+    <recordKeyType typeId="8c240c7e-222c-5b57-a3c5-e2afb6306a4a" valueTypeId="26ef7283-536b-5b51-9e7d-cce245d3c495"/>
+    <recordType typeId="23d82056-ee37-5c4c-bfce-dc1eda8514c5" valueTypeId="6adaad66-1ae3-5631-bd70-d37a52caa3a9"/>
+    <recalcsType typeId="fd405bea-41e2-5d6c-8a35-d8c0b4bbf3f4" valueTypeId="9c192be9-9916-50a1-b215-81a6c0bbe91c"/>
+  </producedTypes>
+  <name>ВКМ_Удержания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Удержания</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <periodicity>Month</periodicity>
+  <basePeriod>true</basePeriod>
+  <chartOfCalculationTypes>ChartOfCalculationTypes.ВКМ_Удержания</chartOfCalculationTypes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="729f7c3f-0f42-58c3-aa94-e29b3fbaac98">
+    <name>Результат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Результат</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="3b6065cd-8e3d-52df-8722-6b16c37a572c">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВКМ_Сотрудники</types>
+    </type>
+    <fullTextSearch>Use</fullTextSearch>
+    <baseEquality>true</baseEquality>
+  </dimensions>
+</mdclass:CalculationRegister>

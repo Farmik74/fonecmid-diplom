@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8361546c-7d13-5949-ae41-da763feb7b40">
+  <producedTypes>
+    <objectType typeId="1bcba327-6b1d-5e59-b976-5e6fb6c1405b" valueTypeId="72a966d3-a2aa-5c74-92a7-664f629146a6"/>
+    <refType typeId="f273cde5-447d-50ce-82c7-3d4bdd57c895" valueTypeId="8f515309-4148-5726-b852-3fc2e2df7175"/>
+    <selectionType typeId="6f387364-a06c-50e2-8c1d-4d1f6face833" valueTypeId="d63ab2d0-802d-56d8-8572-238834655933"/>
+    <listType typeId="4ea2013c-cf6d-5d15-a4ac-b24eee102847" valueTypeId="2587593a-f49a-5dde-99b1-6d35dd63aad8"/>
+    <managerType typeId="e585964f-034f-5219-9f2e-fb832458b5b4" valueTypeId="9b17c9bd-087c-5b46-b6ef-57051af54547"/>
+  </producedTypes>
+  <name>ВКМ_ГрафикиРаботы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Графики работы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ВКМ_ГрафикиРаботы.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ВКМ_ГрафикиРаботы.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>График работы</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="740f1350-8052-5c92-906d-7d647113c6bb">
+      <name>Пятидневка</name>
+      <description>Пятидневка</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="098783ca-74c0-5bb3-8ca3-23135338e212">
+  <producedTypes>
+    <selectionType typeId="9ed03f6b-dc03-50de-a594-4ecb44802be5" valueTypeId="6c8bf136-e6e3-5ba4-b15a-1a598095c0ea"/>
+    <listType typeId="53a17b84-e580-56d1-8a8a-6cc7c2a50436" valueTypeId="f436f7a5-df3d-5935-96e9-c503d20d41cd"/>
+    <managerType typeId="6b501514-67a4-5438-bfac-61df7737b2fc" valueTypeId="6c082c23-7c3b-567f-9794-4354edc3be32"/>
+    <recordSetType typeId="d1093cbd-2c1d-579c-85bd-bb79fc688c63" valueTypeId="6e837f1b-9174-57b7-b011-8fd06432ca22"/>
+    <recordKeyType typeId="dafb2cf2-6eab-5a3c-88a5-18897bb2cbc7" valueTypeId="dc4a535b-1988-5eb6-8fad-f1507cca14a1"/>
+    <recordType typeId="7fbbe4cd-9640-521d-b667-05542bd32a49" valueTypeId="3a880521-fa35-5e12-9e0d-fccd37e24178"/>
+    <recordManagerType typeId="a9bae975-cb5e-5fde-856f-ec0ba4410426" valueTypeId="08fab695-bdb2-5a04-8cf0-d74c925c3546"/>
+  </producedTypes>
+  <name>ВКМ_ГрафикиРаботыДанные</name>
+  <synonym>
+    <key>ru</key>
+    <value>Данные графиков работы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="99b3dbf2-8726-52d5-8bcc-ce298ec81ea5">
+    <name>Значение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Значение</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>1</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="5d7a5e03-2d76-5f07-af17-75b0ab688185">
+    <name>ГрафикРаботы</name>
+    <synonym>
+      <key>ru</key>
+      <value>График работы</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВКМ_ГрафикиРаботы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="e53d6761-f7c1-5b8b-b3ed-1aed70e6711d">
+    <name>Дата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>
