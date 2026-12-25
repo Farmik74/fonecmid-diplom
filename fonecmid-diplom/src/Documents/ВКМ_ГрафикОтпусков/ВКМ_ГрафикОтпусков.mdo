@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ed8da34b-076e-5ceb-8877-e9abdce33247">
+  <producedTypes>
+    <objectType typeId="6f34f28e-f5d4-51e9-8064-3891f8674865" valueTypeId="d4b4d2f8-262f-589d-928f-d26878d4ca4c"/>
+    <refType typeId="a8c89d24-3e42-579d-81c8-bf651c0f99c3" valueTypeId="8437929e-3818-59a1-b6d0-11f75667f7cb"/>
+    <selectionType typeId="3a985a5a-475d-578d-86a5-9ffc87785303" valueTypeId="763ad76e-ec3a-5d74-ba4e-074feaf21da9"/>
+    <listType typeId="be6a48bc-fcf0-5560-ae46-aded25f2b62e" valueTypeId="9494c002-41f1-5026-8e4f-b8117440ac24"/>
+    <managerType typeId="f0dc136b-a5ec-56d2-8ccf-a73d2ef79a6e" valueTypeId="501dafed-9c11-520b-98ef-0973c970becc"/>
+  </producedTypes>
+  <name>ВКМ_ГрафикОтпусков</name>
+  <synonym>
+    <key>ru</key>
+    <value>График отпусков</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ВКМ_ГрафикОтпусков.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <listPresentation>
+    <key>ru</key>
+    <value>Графики отпусков</value>
+  </listPresentation>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ВКМ_ГрафикОтпусков.Form.ФормаДокумента</defaultObjectForm>
+  <registerRecords>AccumulationRegister.ВКМ_ОтпускаСотрудников</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="60a3419f-0394-5c98-8923-5a0953498383">
+    <name>Год</name>
+    <synonym>
+      <key>ru</key>
+      <value>Год</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>4</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="1d76983f-d320-5c7d-8d4d-8735b0eb2c94">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="a6d9078f-242c-51d8-8181-21b85d14ca2d">
+    <name>АнализГрафика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Анализ графика отпусков</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="2d99a248-2658-50df-9b67-53479f89e0c4">
+    <producedTypes>
+      <objectType typeId="4632835c-a281-5b65-986b-165d29456419" valueTypeId="edf47a97-967a-5253-824d-3170bdcfd843"/>
+      <rowType typeId="82bb3f71-b1bb-5a63-bfe0-69d1632003e2" valueTypeId="39c21922-2626-5d7c-baec-d501533c7c47"/>
+    </producedTypes>
+    <name>ОтпускаСотрудников</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отпуска сотрудников</value>
+    </synonym>
+    <attributes uuid="0bb7028e-e114-511c-9d7b-0c54d8f1bd98">
+      <name>Сотрудник</name>
+      <synonym><key>ru</key><value>Сотрудник</value></synonym>
+      <type><types>CatalogRef.ВКМ_Сотрудники</types></type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="224db5c9-f2e2-5556-9962-66a7176a1c84">
+      <name>ДатаНачала</name>
+      <synonym><key>ru</key><value>Дата начала</value></synonym>
+      <type><types>Date</types><dateQualifiers><dateFractions>Date</dateFractions></dateQualifiers></type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="18ebae36-f827-5c55-9eac-1a1e8f645978">
+      <name>ДатаОкончания</name>
+      <synonym><key>ru</key><value>Дата окончания</value></synonym>
+      <type><types>Date</types><dateQualifiers><dateFractions>Date</dateFractions></dateQualifiers></type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

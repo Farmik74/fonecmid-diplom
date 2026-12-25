@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="20b81863-2940-5485-9eaf-8f2b5bfb8732">
+  <producedTypes>
+    <selectionType typeId="d2f9f286-938a-5aa9-8f47-46de8e09ed48" valueTypeId="ef1d45fb-690c-5be1-9b72-b70ccee22194"/>
+    <listType typeId="f09e4300-d1c2-5705-8bb5-fa7fee9a80b4" valueTypeId="7f4b7252-1d8c-5736-9f95-f964cda1d9c5"/>
+    <managerType typeId="ea644033-865c-52ed-8077-87878d0971fa" valueTypeId="8cc102bd-826c-5ff5-87df-feb81ebb8e8e"/>
+    <recordSetType typeId="13b7effa-8e65-5455-8394-2fdd357d4d81" valueTypeId="8afe6b17-ad42-556a-a71c-deacc73ad8e7"/>
+    <recordKeyType typeId="e8cdbddc-ae74-5f5b-a8c4-d431d8e3f307" valueTypeId="63b99fe4-a1c5-5abd-a0ab-da407963bc0c"/>
+    <recordType typeId="9c4ed47f-6589-550c-81ef-f403d490a29b" valueTypeId="48580099-72bf-5811-88a6-21fc3d0ff967"/>
+  </producedTypes>
+  <name>ВКМ_ОтпускаСотрудников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отпуска сотрудников</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="eecfc6b9-1866-55e5-b0c9-637311aefae8">
+    <name>КоличествоДней</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество дней</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="839c9cde-297c-5c7e-b576-1a9e6e9f7d81">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВКМ_Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="a5420f55-4c64-5f32-8597-0dfa0cbd7d96">
+    <name>Год</name>
+    <synonym>
+      <key>ru</key>
+      <value>Год</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>4</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>
