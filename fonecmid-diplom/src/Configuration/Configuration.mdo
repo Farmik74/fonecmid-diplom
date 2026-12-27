@@ -632,6 +632,9 @@
   <roles>Role.ВКМ_ЧтениеСотрудников</roles>
   <roles>Role.ВКМ_ЧтениеКонстантВКМ</roles>
   <roles>Role.ВКМ_КадровикРасчетчик</roles>
+  <roles>Role.ВКМ_ОтчетВыработкаСпециалистов</roles>
+  <roles>Role.ВКМ_ОтчетАнализВыставленныхАктов</roles>
+  <roles>Role.ВКМ_ОтчетыЗарплатаИОтпуска</roles>
   <commonTemplates>CommonTemplate.ДанныеПечатиОбщиеРеквизиты</commonTemplates>
   <commonTemplates>CommonTemplate.ДанныеПечатиРегистрСимволов</commonTemplates>
   <commonTemplates>CommonTemplate.ИнструкцияКакВыполнитьНастройкуМакетаOfficeOpen</commonTemplates>
@@ -1303,6 +1306,10 @@
   <reports>Report.ПрогрессОтложенногоОбновления</reports>
   <reports>Report.СведенияОПользователях</reports>
   <reports>Report.УниверсальныйОтчет</reports>
+  <reports>Report.ВКМ_ВыработкаСпециалистов</reports>
+  <reports>Report.ВКМ_АнализВыставленныхАктов</reports>
+  <reports>Report.ВКМ_РасчетыССотрудниками</reports>
+  <reports>Report.ВКМ_РасходЗапланированныхОтпусков</reports>
   <dataProcessors>DataProcessor.АвтоматическоеИзвлечениеТекстов</dataProcessors>
   <dataProcessors>DataProcessor.ВводКонтактнойИнформации</dataProcessors>
   <dataProcessors>DataProcessor.ГрупповоеИзменениеРеквизитов</dataProcessors>
