@@ -22,6 +22,7 @@
   <content>Role.ВКМ_МассовоеСозданиеАктов</content>
   <content>Role.ВКМ_ЧтениеСотрудников</content>
   <content>Role.ВКМ_ЧтениеКонстантВКМ</content>
+  <content>Subsystem.ВКМ_ОбслуживаниеКлиентов</content>
   <content>Subsystem.ВКМ_РасчетЗарплаты</content>
   <content>Catalog.ВКМ_ГрафикиРаботы</content>
   <content>InformationRegister.ВКМ_ГрафикиРаботыДанные</content>
