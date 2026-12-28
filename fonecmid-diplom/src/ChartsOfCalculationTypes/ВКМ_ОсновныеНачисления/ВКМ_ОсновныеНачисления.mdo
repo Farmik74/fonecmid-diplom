@@ -37,7 +37,7 @@
       <code xsi:type="core:StringValue">
         <value>000000001</value>
       </code>
-      <displacing>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.Отпуск</displacing>
+      <displaced>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.Отпуск</displaced>
       <leading>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.Отпуск</leading>
     </items>
     <items id="48f9d148-3b62-51cf-9a57-c21e6c98ff95">
