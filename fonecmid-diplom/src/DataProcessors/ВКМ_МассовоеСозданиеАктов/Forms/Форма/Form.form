@@ -39,10 +39,6 @@
         <key>ru</key>
         <value>ДФ='ММММ гггг'</value>
       </format>
-      <editFormat>
-        <key>ru</key>
-        <value>ДФ='ММММ гггг'</value>
-      </editFormat>
       <chooseType>true</chooseType>
       <typeDomainEnabled>true</typeDomainEnabled>
       <textEdit>true</textEdit>
